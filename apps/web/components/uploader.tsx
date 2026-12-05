@@ -42,7 +42,6 @@ export default function Uploader() {
 
         // Private blob URLs are not directly accessible in the browser.
         // Serve them through a delivery route that streams the content.
-        // See: https://vercel.com/docs/vercel-blob/private-storage
         const deliveryUrl = `/api/blob?pathname=${encodeURIComponent(blob.pathname)}`
 
         toast(

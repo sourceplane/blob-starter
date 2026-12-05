@@ -11,7 +11,7 @@ initOpenNextCloudflareForDev()
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   // Uploads are served by this app's own /api/blob route, so no remote image
-  // host is needed (the template allowed public.blob.vercel-storage.com).
+  // host is needed.
   output: 'standalone',
   outputFileTracingRoot: path.join(__dirname, '../..'),
   // Dev server only (`next build` ignores it): orun.work's live Preview tab
